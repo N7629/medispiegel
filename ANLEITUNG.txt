@@ -1,0 +1,17 @@
+MediSpiegel – installierbare Offline-App (PWA)
+=============================================
+
+Inhalt: index.html, manifest.webmanifest, sw.js und drei Icons.
+
+So kommt die App aufs Android-Handy:
+1. Den Ordnerinhalt einmalig auf einen HTTPS-Webspace laden, z. B. GitHub Pages
+   (kostenlos) oder den eigenen Webspace. Persönliche Daten liegen NICHT in diesen
+   Dateien – sie entstehen erst auf deinem Handy und bleiben dort.
+2. Die Adresse in Chrome auf dem Handy öffnen → Menü ⋮ → "App installieren"
+   bzw. "Zum Startbildschirm hinzufügen".
+3. Ab jetzt startet MediSpiegel wie eine normale App – komplett ohne Internet.
+
+Ohne Webspace: Die Datei "MediSpiegel.html" (Einzeldatei) funktioniert ebenfalls
+offline, wenn du sie direkt im Browser öffnest. Je nach Android-Version speichert
+Chrome bei lokal geöffneten Dateien aber nicht zuverlässig – dann regelmäßig über
+Profil → Datensicherung exportieren.
